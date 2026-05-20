@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+dist/
+.playwright-cli/
+coverage/
+*.local
+.env
+.env.*
+!.env.example
